@@ -70,4 +70,3 @@ Imagen → Escala de grises → Calibración (2 clics) → Factor mm/píxel
 ## Licencia
 
 Uso académico / libre.
-```
