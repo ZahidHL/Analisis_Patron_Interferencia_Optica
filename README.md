@@ -19,10 +19,55 @@ Este código procesa una imagen de un patrón de interferencia (por ejemplo, de 
 2. Ejecuta el script en MATLAB:
    ```matlab
    analisis_interferencia
-3. Calibración: en la Figura 1, haz clic en la marca inicial y en la marca a 10 mm de la graduación.
-4. Perfil: traza una línea sobre el patrón de interferencia con improfile (doble clic para finalizar).
-5. Resultados:
-
+   ```
+3. **Calibración:** en la Figura 1, haz clic en la marca inicial y en la marca a 10 mm de la graduación.
+4. **Perfil:** traza una línea sobre el patrón de interferencia con `improfile` (doble clic para finalizar).
+5. **Resultados:**
    - Figura 2: gráfica de Intensidad vs. Distancia (mm).
-
    - Consola: lista de máximos detectados con su intensidad y ubicación en mm.
+
+## Flujo del algoritmo
+
+```
+Imagen → Escala de grises → Calibración (2 clics) → Factor mm/píxel
+       → Perfil de intensidad (improfile) → Conversión a mm
+       → Detección de picos (findpeaks) → Reporte de máximos
+```
+
+## Parámetros ajustables
+
+| Parámetro | Ubicación | Descripción |
+|-----------|-----------|-------------|
+| `'D140.jpeg'` | Línea 2 | Nombre/archivo de la imagen de entrada |
+| `'MinPeakDistance', 35` | Llamada a `findpeaks` | Distancia mínima (en píxeles) entre picos; ajustar según el patrón |
+| `10` (mm) | Cálculo de `factor_conversion` | Distancia real entre las marcas de calibración |
+
+## Salidas
+
+- **Figura 1:** imagen con la línea de perfil trazada.
+- **Figura 2:** perfil de intensidad vs. distancia en mm.
+- **Consola:** ubicación e intensidad de cada máximo detectado.
+
+## Limitaciones y notas
+
+- El `MinPeakDistance` es fijo (35 px); para patrones con franjas muy cercanas o muy separadas conviene ajustarlo.
+- No se calcula automáticamente la separación promedio entre franjas (resultado habitual de interés); se puede añadir:
+  ```matlab
+  separacion_promedio = mean(diff(ubicacion_picos_mm));
+  ```
+- El ajuste de longitudes entre `distancia_mm` y `P` es un parche; podría reemplazarse por `linspace`.
+- La precisión depende de la calidad de la calibración manual (2 clics).
+
+## Estructura del repositorio
+
+```
+.
+├── analisis_interferencia.m   % Script principal
+├── D140.jpeg                  % Imagen de ejemplo (no incluida)
+└── README.md
+```
+
+## Licencia
+
+Uso académico / libre.
+```
