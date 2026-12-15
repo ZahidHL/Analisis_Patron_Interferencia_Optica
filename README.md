@@ -22,5 +22,7 @@ Este código procesa una imagen de un patrón de interferencia (por ejemplo, de 
 3. Calibración: en la Figura 1, haz clic en la marca inicial y en la marca a 10 mm de la graduación.
 4. Perfil: traza una línea sobre el patrón de interferencia con improfile (doble clic para finalizar).
 5. Resultados:
-   Figura 2: gráfica de Intensidad vs. Distancia (mm).
-   Consola: lista de máximos detectados con su intensidad y ubicación en mm.
+
+   - Figura 2: gráfica de Intensidad vs. Distancia (mm).
+
+   - Consola: lista de máximos detectados con su intensidad y ubicación en mm.
