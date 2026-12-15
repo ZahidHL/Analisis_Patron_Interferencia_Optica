@@ -16,15 +16,23 @@ Este código procesa una imagen de un patrón de interferencia (por ejemplo, de 
 ## Uso
 
 1. Coloca la imagen del patrón (por ejemplo `D140.jpeg`) en el mismo directorio que el script.
+
+![](images/D140.png)
+   
 2. Ejecuta el script en MATLAB:
    ```matlab
    interferencia_patron
    ```
 3. **Calibración:** en la Figura 1, haz clic en la marca inicial y en la marca a 10 mm de la graduación.
 4. **Perfil:** traza una línea sobre el patrón de interferencia con `improfile` (doble clic para finalizar).
+
+![](images/grises.png)
+   
 5. **Resultados:**
    - Figura 2: gráfica de Intensidad vs. Distancia (mm).
    - Consola: lista de máximos detectados con su intensidad y ubicación en mm.
+
+     ![](images/figura.png)
 
 ## Flujo del algoritmo
 
