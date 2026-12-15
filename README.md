@@ -17,7 +17,9 @@ Este código procesa una imagen de un patrón de interferencia (por ejemplo, de 
 
 1. Coloca la imagen del patrón (por ejemplo `D140.jpeg`) en el mismo directorio que el script.
 
-<img src="images/D140.jpeg" alt="Perfil de intensidad" width="400">
+<p align="center">
+   <img src="images/D140.jpeg" alt="Perfil de intensidad" width="400">
+</p>
    
 2. Ejecuta el script en MATLAB:
    ```matlab
@@ -26,13 +28,17 @@ Este código procesa una imagen de un patrón de interferencia (por ejemplo, de 
 3. **Calibración:** en la Figura 1, haz clic en la marca inicial y en la marca a 10 mm de la graduación.
 4. **Perfil:** traza una línea sobre el patrón de interferencia con `improfile` (doble clic para finalizar).
 
-<img src="images/grises.png" alt="Perfil de intensidad" width="400">
+<p align="center">
+  <img src="images/grises.png" alt="Perfil de intensidad" width="400">
+</p>
    
 5. **Resultados:**
    - Figura 2: gráfica de Intensidad vs. Distancia (mm).
    - Consola: lista de máximos detectados con su intensidad y ubicación en mm.
 
-<img src="images/figura.jpg" alt="Perfil de intensidad" width="400">
+<p align="center">
+   <img src="images/figura.jpg" alt="Perfil de intensidad" width="400">
+</p>
 
 ## Flujo del algoritmo
 
